@@ -12,6 +12,13 @@ de la más a la menos conveniente según el margen bruto.
 > supuestos declarados. Ver la sección [Datos: fuentes, cálculos y supuestos](#5-datos-fuentes-cálculos-y-supuestos).
 
 ---
+# Links
+
+- App de Streamlit: https://optimizacionfinal-grupo2-uiwrwkyhzlze9scmznbd8y.streamlit.app/
+- Informe: https://drive.google.com/file/d/1zhe432MCSVvlqxLJkut7-K56eZ2f9DzQ/view?usp=drive_link
+- Video de presentación: https://drive.google.com/file/d/1E-vA9yKpNItRWgDtuguK67ZuNymLAmrO/view?usp=drive_link
+
+---
 
 ## Contexto: la Cuenca del Salado
 
